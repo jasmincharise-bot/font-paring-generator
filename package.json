@@ -1,0 +1,11 @@
+{
+  "name": "font-pairing-generator",
+  "version": "1.0.0",
+  "description": "Interactive font pairing generator, filterable by vibe",
+  "scripts": {
+    "dev": "npx serve . --listen 3000",
+    "start": "npx serve ."
+  },
+  "keywords": ["fonts", "typography", "design", "google-fonts"],
+  "license": "MIT"
+}
